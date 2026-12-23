@@ -1,36 +1,40 @@
-# 📓 Sổ tay học tiếng Đức · Deutsch-Heft · German Notebook
+# German Notebook
 
-Học tiếng Đức từ con số 0. Mỗi bài là một trang HTML, có đối chiếu 🇬🇧 tiếng Anh và 🇻🇳 tiếng Việt, phát âm bằng giọng đọc của trình duyệt và phần luyện tập tự chấm điểm.
+Learn German from zero. Each lesson is a web page with English and Vietnamese translations, browser text-to-speech and self-graded exercises.
 
-## Cấu trúc
+**Start learning:** [phihung0131.github.io/hoc-tieng-duc](https://phihung0131.github.io/hoc-tieng-duc/)
+
+## Structure
 
 ```
-index.html          ← mục lục (tự tạo từ assets/lessons.js)
+index.html          table of contents, built from assets/lessons.js
+games.html          games
+lich-hoc-a1.html    A1 study schedule
+lessons/            one HTML file per lesson
+anki/               Anki deck for A1
 assets/
-  style.css         ← giao diện chung
-  app.js            ← hiển thị bài học, phát âm, luyện tập
-  lessons.js        ← danh sách bài
-lessons/
-  bai-01.html … bai-05.html
+  style.css         shared styles
+  app.js            lesson rendering, speech, exercises
+  lessons.js        lesson list
 ```
 
-## Thêm bài mới
+## Add a lesson
 
-1. Copy một file bài, ví dụ `lessons/bai-05.html` → `lessons/bai-06.html`.
-2. Sửa `window.LESSON = { ... }` trong file mới.
-3. Thêm 1 dòng vào `assets/lessons.js`.
+1. Copy an existing file in `lessons/` and give it the next number.
+2. Edit `window.LESSON = { ... }` in the new file.
+3. Add one line to `assets/lessons.js`.
 
-### Các loại phần (section)
+### Section types
 
-| type       | Dùng cho                          | Dữ liệu |
-|------------|-----------------------------------|---------|
-| `vocab`    | Từ vựng / mẫu câu                 | `items: [[de, phiên âm, en, vi, ghi chú?], ...]` |
-| `grammar`  | Ngữ pháp, bảng, so sánh           | `html: "..."` (thêm `data-say="..."` để bấm nghe) |
-| `dialog`   | Hội thoại                         | `lines: [[người nói, de, en, vi], ...]` |
-| `alphabet` | Lưới chữ cái                      | `letters: [[chữ, tên, từ ví dụ, phiên âm, en, vi, chú ý?], ...]` |
+| Type | Use | Data |
+|---|---|---|
+| `vocab` | Words and phrases | `items: [[de, pronunciation, en, vi, note?], ...]` |
+| `grammar` | Grammar, tables, comparisons | `html: "..."` (add `data-say="..."` for click to listen) |
+| `dialog` | Dialogues | `lines: [[speaker, de, en, vi], ...]` |
+| `alphabet` | Letter grid | `letters: [[letter, name, example, pronunciation, en, vi, note?], ...]` |
 
-### Luyện tập (`quiz`)
+### Exercises (`quiz`)
 
-- `kinds`: `meaning`, `listen`, `reverse`, `article`, `letter`. Câu hỏi được tạo tự động từ các phần `vocab`.
-- `custom`: câu hỏi tự viết, dạng `{ q: "Ich ___ Nam.", opts: [...], a: "heiße", en, vi, why }`.
-- `count`: số câu mỗi lượt.
+- `kinds`: `meaning`, `listen`, `reverse`, `article`, `letter`. Questions are generated from the `vocab` sections.
+- `custom`: your own questions, such as `{ q: "Ich ___ Nam.", opts: [...], a: "heiße", en, vi, why }`.
+- `count`: number of questions per round.
