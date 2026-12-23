@@ -2,7 +2,7 @@
 
 Learn German from zero. Each lesson is a web page with English and Vietnamese translations, browser text-to-speech and self-graded exercises.
 
-**Start learning:** [phihung0131.github.io/hoc-tieng-duc](https://phihung0131.github.io/hoc-tieng-duc/)
+**Start learning:** [phihung0131.github.io/german-notebook](https://phihung0131.github.io/german-notebook/)
 
 ## Structure
 

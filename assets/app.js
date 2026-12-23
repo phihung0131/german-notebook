@@ -264,7 +264,7 @@
       <div class="quick">
         <a class="qcard" href="lich-hoc-a1.html"><b>📅 Lịch học A1</b><span>91 ngày · checklist từng ngày</span></a>
         <a class="qcard" href="games.html"><b>🎮 Sân chơi</b><span>5 trò chơi, XP, cấp độ, chuỗi ngày</span></a>
-        <a class="qcard" href="https://phihung0131.github.io/hoc-tieng-duc/anki/tieng-duc-a1.apkg"><b>🃏 Bộ thẻ Anki A1</b><span>Tải file .apkg · hướng dẫn trong Lịch học</span></a>
+        <a class="qcard" href="https://phihung0131.github.io/german-notebook/anki/tieng-duc-a1.apkg"><b>🃏 Bộ thẻ Anki A1</b><span>Tải file .apkg · hướng dẫn trong Lịch học</span></a>
       </div>
       ${[1, 2, 3].map(m => {
         const ls = LIST.filter(x => (x.month || 1) === m);
@@ -330,7 +330,7 @@
       <details class="sec gd"><summary><h2><span class="n">3</span>Cài bộ thẻ Anki</h2></summary>
         <ol class="steps">
           <li>Cài <b>Anki</b> trên máy tính (miễn phí, apps.ankiweb.net) hoặc <b>AnkiDroid</b> trên Android (miễn phí). iPhone dùng AnkiMobile (trả phí).</li>
-          <li>Tải file <a href="https://phihung0131.github.io/hoc-tieng-duc/anki/tieng-duc-a1.apkg"><b>tieng-duc-a1.apkg</b></a> rồi mở bằng Anki (File → Import).</li>
+          <li>Tải file <a href="https://phihung0131.github.io/german-notebook/anki/tieng-duc-a1.apkg"><b>tieng-duc-a1.apkg</b></a> rồi mở bằng Anki (File → Import).</li>
           <li>Bộ thẻ chia thành các deck con <b>Bài 01 … Bài 25</b>. Mỗi từ có 2 thẻ: Đức → nghĩa và nghĩa → Đức. Thẻ tự đọc tiếng Đức nếu máy có giọng Deutsch.</li>
           <li>Chỉ học deck con của bài <b>đang học</b>, không học trước. Đặt <b>New cards/day = 20</b>.</li>
           <li>Bấm <b>Again</b> nếu quên, <b>Good</b> nếu nhớ. Đừng bấm Easy quá nhiều.</li>
